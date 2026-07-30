@@ -1,0 +1,147 @@
+.beauty-studio {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.studio-hero {
+  text-align: center;
+  margin-bottom: 4rem;
+  padding-top: 2rem;
+}
+
+.studio-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 2rem;
+  color: var(--cherry-wine);
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: var(--white);
+  border-radius: 24px;
+  padding: 1rem 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+}
+
+.search-icon {
+  color: var(--cherry-wine);
+  margin-right: 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+  font-family: var(--font-body);
+  color: var(--graphite);
+}
+
+.search-bar input::placeholder {
+  color: var(--slate-gray);
+}
+
+.style-chips {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.style-chip {
+  background-color: var(--soft-mist);
+  color: var(--cherry-wine);
+  padding: 0.75rem 1.5rem;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.style-chip:hover {
+  background-color: var(--dusty-blue);
+}
+
+.configuration-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.config-header {
+  padding: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.config-header h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.config-sections {
+  padding: 1rem 2.5rem;
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+
+.config-label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--graphite);
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--slate-gray);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  border-color: var(--cherry-wine);
+  color: var(--cherry-wine);
+  background-color: var(--soft-mist);
+}
+
+.config-divider {
+  height: 1px;
+  background-color: var(--border);
+}
+
+.upload-mini {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--slate-gray);
+  font-size: 0.95rem;
+}
+
+.text-btn {
+  color: var(--cherry-wine);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.config-footer {
+  padding: 2.5rem;
+  background-color: var(--soft-mist);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.generate-btn {
+  width: 100%;
+}

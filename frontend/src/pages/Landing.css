@@ -1,0 +1,259 @@
+.landing-page {
+  width: 100%;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.hero-title {
+  font-size: 25vw;
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+  color: var(--text-primary);
+  margin: 0;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-text-small {
+  position: absolute;
+  top: 10%;
+  left: 2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.8;
+  z-index: 10;
+}
+
+.hero-right-text {
+  position: absolute;
+  bottom: 10%;
+  right: 2rem;
+  text-align: right;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.8;
+  z-index: 10;
+}
+
+.hero-actions {
+  position: absolute;
+  bottom: 10%;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  z-index: 10;
+}
+
+.btn-primary {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 1rem 2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.02);
+}
+
+.btn-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--text-primary);
+  padding-bottom: 0.2rem;
+}
+
+.hero-image-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.face-silhouette {
+  width: 400px;
+  height: 600px;
+  background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.05));
+  border-radius: 200px 200px 0 0;
+}
+
+/* Categories Section */
+.categories-section {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 4rem 0;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.category-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cat-img-placeholder {
+  width: 100px;
+  height: 120px;
+  background-color: #333;
+}
+
+.cat-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.cat-info p {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.btn-text {
+  color: var(--text-light);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.btn-text:hover {
+  border-color: var(--text-light);
+}
+
+/* Editorial Section */
+.editorial-section {
+  background-color: #e0e0e0;
+  padding: 6rem 0;
+}
+
+.editorial-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.editorial-text {
+  flex: 1;
+}
+
+.editorial-text .subtitle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.editorial-text h2 {
+  font-size: 5rem;
+  line-height: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.editorial-text .desc {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}
+
+.editorial-image-placeholder {
+  flex: 1;
+  height: 600px;
+  background-color: #ccc;
+  margin-left: 4rem;
+}
+
+/* Features Banner */
+.features-banner {
+  background-color: var(--bg-primary);
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+
+.feature h4 {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature p {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+  .editorial-flex {
+    flex-direction: column;
+  }
+  .editorial-image-placeholder {
+    margin-left: 0;
+    margin-top: 2rem;
+    width: 100%;
+  }
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-title {
+    font-size: 30vw;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
